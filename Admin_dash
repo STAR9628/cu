@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        .header {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        .dashboard {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: auto 1fr;
+            height: 100vh;
+        }
+        .sidebar {
+            background-color: #444;
+            color: white;
+            padding: 15px;
+        }
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 8px 0;
+            text-decoration: none;
+        }
+        .sidebar a:hover {
+            background-color: #555;
+        }
+        .content {
+            background-color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 15px;
+        }
+        .card {
+            background-color: #e3e3e3;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Admin Dashboard</h1>
+</div>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h3>Menu</h3>
+        <a href="#">Home</a>
+        <a href="#">Users</a>
+        <a href="#">Settings</a>
+        <a href="#">Reports</a>
+    </div>
+
+    <div class="content">
+        <div class="card">Total Users: 120</div>
+        <div class="card">Active Sessions: 25</div>
+        <div class="card">New Messages: 8</div>
+        <div class="card">Sales: $5000</div>
+        <div class="card">Orders: 35</div>
+        <div class="card">Support Tickets: 3</div>
+    </div>
+</div>
+
+</body>
+</html>
+
